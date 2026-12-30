@@ -1,6 +1,6 @@
 # Modelos padrão
 
-Os modelos de issue desta pasta valem para todos os meus repositórios públicos que não têm modelos próprios, incluindo os jogos da [Code Fauna](https://github.com/YUCAVALCANTE/code-fauna).
+Os modelos de issue deste repositório valem para todos os meus repositórios públicos que não têm modelos próprios, incluindo os jogos da [Code Fauna](https://github.com/YUCAVALCANTE/code-fauna).
 
 - **Erro:** algo não funcionou ou está errado.
 - **Sugestão:** uma ideia para melhorar.
